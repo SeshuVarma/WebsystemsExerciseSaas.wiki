@@ -17,29 +17,29 @@ google-cloud-vision - artifact is necessary for detecting labels.
 # 2. Configuration Set up in Google Cloud Console
 
 ### 1. Create a new project.
- <image url>
+![](https://github.com/SeshuVarma/WebsystemsExerciseSaas/blob/main/WebSystemsSaas/1.create%20project.PNG)
 
 ### 2. Enable Vision API.
-<image url>
+![](https://github.com/SeshuVarma/WebsystemsExerciseSaas/blob/main/WebSystemsSaas/2.Enable%20Vision%20Api.PNG)
 
 ### 3. Grant Service account to access the project.
-<image url>
+![](https://github.com/SeshuVarma/WebsystemsExerciseSaas/blob/main/WebSystemsSaas/3.Create%20Vision%20Service.PNG)
 
 ### 4. Authenticating with Service account.
-<image url>
+![](https://github.com/SeshuVarma/WebsystemsExerciseSaas/blob/main/WebSystemsSaas/4.Credentials.PNG)
 
 ### 5. Verify the Service Account status.
-<image url>
+![](https://github.com/SeshuVarma/WebsystemsExerciseSaas/blob/main/WebSystemsSaas/5.Service%20Account%20Status.PNG)
 
 ### 6. create a key to request the vision api from your application.
-<image url>
+![](https://github.com/SeshuVarma/WebsystemsExerciseSaas/blob/main/WebSystemsSaas/6.Create%20Request%20Vision%20Api%20Key.PNG)
 
 # 3. Create Application Access Page and its corresponding servlets
 **Home.jsp** - Allows you to upload an image.
 **Upload.java** - It's a servlet which recieves the request. Upon receiving the request, the image is converts as blobbytes and is processed in the method getImageLabels() to fetch its labels using the google cloud vision api. The fetched results are redirected to the view - Labels.jsp
 
-<image url>
+![](https://github.com/SeshuVarma/WebsystemsExerciseSaas/blob/main/WebSystemsSaas/deployed.PNG)
 
 **Labels.jsp** - Returns the view of the image with its corresponding labels
 
-<image url>
+![](https://github.com/SeshuVarma/WebsystemsExerciseSaas/blob/main/WebSystemsSaas/labeldetection.PNG)
